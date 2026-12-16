@@ -11,11 +11,3 @@ def classificar_distancia(d):
         return "erro"
 
 
-print(classificar_distancia(-1))
-print(classificar_distancia(0))
-print(classificar_distancia(7))
-print(classificar_distancia(7.1))
-print(classificar_distancia(15))
-print(classificar_distancia(30))
-print(classificar_distancia(30.1))
-
