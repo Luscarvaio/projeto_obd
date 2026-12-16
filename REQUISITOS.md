@@ -1,0 +1,5 @@
+d < 0  → erro          (REQ-05)
+0 ≤ d ≤ 7   → frenagem (REQ-04)
+7 < d ≤ 15  → alerta   (REQ-03)
+15 < d ≤ 30 → aviso    (REQ-02)
+30 < d      → livre    (REQ-01)
